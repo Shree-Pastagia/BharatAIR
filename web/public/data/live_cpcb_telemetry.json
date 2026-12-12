@@ -1,7 +1,7 @@
 {
   "source": "Open Government Data (data.gov.in) - CPCB CAAQMS Live Telemetry",
   "resource_id": "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
-  "polled_at": "2026-12-11T10:17:16.573649",
+  "polled_at": "2026-12-12T04:13:43.514038",
   "cities": {
     "Delhi": {
       "station_count": 0,
