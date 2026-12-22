@@ -1,56 +1,56 @@
 {
   "source": "Open Government Data (data.gov.in) - CPCB CAAQMS Live Telemetry",
   "resource_id": "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
-  "polled_at": "2026-12-22T16:48:56.947730",
+  "polled_at": "2026-12-22T21:59:24.297129",
   "cities": {
     "Delhi": {
-      "station_count": 58,
-      "mean_pm25": 321.2,
-      "min_pm25": 154.0,
-      "max_pm25": 431.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "station_count": 59,
+      "mean_pm25": 319.1,
+      "min_pm25": 132.0,
+      "max_pm25": 422.0,
+      "latest_update": "23-12-2026 02:00:00"
     },
     "Bengaluru": {
       "station_count": 8,
-      "mean_pm25": 111.2,
-      "min_pm25": 81.0,
+      "mean_pm25": 109.8,
+      "min_pm25": 80.0,
       "max_pm25": 163.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "latest_update": "23-12-2026 02:00:00"
     },
     "Mumbai": {
       "station_count": 24,
-      "mean_pm25": 138.2,
-      "min_pm25": 83.0,
-      "max_pm25": 215.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "mean_pm25": 146.4,
+      "min_pm25": 84.0,
+      "max_pm25": 233.0,
+      "latest_update": "23-12-2026 02:00:00"
     },
     "Chennai": {
       "station_count": 7,
-      "mean_pm25": 133.1,
+      "mean_pm25": 118.7,
       "min_pm25": 63.0,
-      "max_pm25": 218.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "max_pm25": 191.0,
+      "latest_update": "23-12-2026 02:00:00"
     },
     "Hyderabad": {
       "station_count": 14,
-      "mean_pm25": 80.1,
-      "min_pm25": 36.0,
-      "max_pm25": 171.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "mean_pm25": 75.1,
+      "min_pm25": 37.0,
+      "max_pm25": 143.0,
+      "latest_update": "23-12-2026 02:00:00"
     },
     "Kolkata": {
       "station_count": 7,
-      "mean_pm25": 153.3,
-      "min_pm25": 87.0,
-      "max_pm25": 184.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "mean_pm25": 157.3,
+      "min_pm25": 86.0,
+      "max_pm25": 191.0,
+      "latest_update": "23-12-2026 02:00:00"
     },
     "Ahmedabad": {
       "station_count": 7,
-      "mean_pm25": 101.1,
-      "min_pm25": 88.0,
-      "max_pm25": 109.0,
-      "latest_update": "22-12-2026 21:00:00"
+      "mean_pm25": 94.1,
+      "min_pm25": 73.0,
+      "max_pm25": 119.0,
+      "latest_update": "23-12-2026 02:00:00"
     }
   },
   "stations": [
@@ -60,439 +60,10 @@
       "station": "NSUT Jaffarpur, Delhi - DPCC",
       "latitude": 28.594004,
       "longitude": 76.909423,
-      "pm25": 289.0,
+      "pm25": 277.0,
       "pm25_min": 81.0,
-      "pm25_max": 383.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Sirifort, Delhi - CPCB",
-      "latitude": 28.5504249,
-      "longitude": 77.2159377,
-      "pm25": 368.0,
-      "pm25_min": 8.0,
-      "pm25_max": 475.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Jawaharlal Nehru Stadium, Delhi - DPCC",
-      "latitude": 28.58028,
-      "longitude": 77.233829,
-      "pm25": 374.0,
-      "pm25_min": 223.0,
-      "pm25_max": 440.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Burari, Delhi-DPCC",
-      "latitude": 28.769667,
-      "longitude": 77.206805,
-      "pm25": 193.0,
-      "pm25_min": 12.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Aya Nagar, Delhi - IITM",
-      "latitude": 28.4706914,
-      "longitude": 77.1099364,
-      "pm25": 308.0,
-      "pm25_min": 66.0,
-      "pm25_max": 448.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Badarpur, Delhi-DPCC",
-      "latitude": 28.513305,
-      "longitude": 77.32634,
-      "pm25": 316.0,
-      "pm25_min": 187.0,
-      "pm25_max": 400.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "North Campus, DU, Delhi - IITM",
-      "latitude": 28.689924,
-      "longitude": 77.214261,
-      "pm25": 376.0,
-      "pm25_min": 216.0,
-      "pm25_max": 460.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "NIH Narela, Delhi - DPCC",
-      "latitude": 28.858447,
-      "longitude": 77.095248,
-      "pm25": 346.0,
-      "pm25_min": 214.0,
-      "pm25_max": 410.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Nangloi, Delhi-DPCC",
-      "latitude": 28.6835525,
-      "longitude": 77.0742812,
-      "pm25": 272.0,
-      "pm25_min": 105.0,
-      "pm25_max": 345.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Jahangirpuri, Delhi - DPCC",
-      "latitude": 28.73282,
-      "longitude": 77.170633,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Bawana, Delhi - DPCC",
-      "latitude": 28.7762,
-      "longitude": 77.051074,
-      "pm25": 401.0,
-      "pm25_min": 237.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Tikri Kalan, Delhi-DPCC",
-      "latitude": 28.67518,
-      "longitude": 76.980506,
-      "pm25": 309.0,
-      "pm25_min": 126.0,
-      "pm25_max": 464.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Ashok Vihar, Delhi - DPCC",
-      "latitude": 28.695381,
-      "longitude": 77.181665,
-      "pm25": 401.0,
-      "pm25_min": 311.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Mundka, Delhi - DPCC",
-      "latitude": 28.684678,
-      "longitude": 77.076574,
-      "pm25": 401.0,
-      "pm25_min": 307.0,
-      "pm25_max": 498.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Cantonment Area, Delhi - DPCC",
-      "latitude": 28.594169,
-      "longitude": 77.1251,
-      "pm25": 272.0,
-      "pm25_min": 63.0,
-      "pm25_max": 370.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "JNU, Delhi - DPCC",
-      "latitude": 28.540721,
-      "longitude": 77.168544,
-      "pm25": 258.0,
-      "pm25_min": 57.0,
-      "pm25_max": 362.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Shadipur, Delhi - CPCB",
-      "latitude": 28.6514781,
-      "longitude": 77.1473105,
-      "pm25": 154.0,
-      "pm25_min": 80.0,
-      "pm25_max": 410.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Pusa, Delhi - DPCC",
-      "latitude": 28.636818,
-      "longitude": 77.173597,
-      "pm25": 331.0,
-      "pm25_min": 207.0,
-      "pm25_max": 397.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Okhla Phase-2, Delhi - DPCC",
-      "latitude": 28.530785,
-      "longitude": 77.271255,
-      "pm25": 387.0,
-      "pm25_min": 167.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Karala, Delhi-DPCC",
-      "latitude": 28.7313303,
-      "longitude": 77.0402585,
-      "pm25": 207.0,
-      "pm25_min": 87.0,
-      "pm25_max": 306.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Ghummanhera, Delhi-DPCC",
-      "latitude": 28.534762,
-      "longitude": 76.91609,
-      "pm25": 279.0,
-      "pm25_min": 163.0,
-      "pm25_max": 323.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Chhawla, Delhi-DPCC",
-      "latitude": 28.553573,
-      "longitude": 76.993845,
-      "pm25": 301.0,
-      "pm25_min": 209.0,
-      "pm25_max": 338.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Jharoda Kalan, Delhi-DPCC",
-      "latitude": 28.645274,
-      "longitude": 76.956375,
-      "pm25": 310.0,
-      "pm25_min": 199.0,
-      "pm25_max": 355.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "IMD Lodhi Road, Delhi - IITM",
-      "latitude": 28.595528,
-      "longitude": 77.225749,
-      "pm25": 246.0,
-      "pm25_min": 99.0,
-      "pm25_max": 319.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Anand Vihar, Delhi - DPCC",
-      "latitude": 28.647622,
-      "longitude": 77.315809,
-      "pm25": 353.0,
-      "pm25_min": 226.0,
-      "pm25_max": 415.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Wazirpur, Delhi - DPCC",
-      "latitude": 28.699793,
-      "longitude": 77.165453,
-      "pm25": 403.0,
-      "pm25_min": 311.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Sri Aurobindo Marg, Delhi - DPCC",
-      "latitude": 28.531346,
-      "longitude": 77.190156,
-      "pm25": 344.0,
-      "pm25_min": 213.0,
-      "pm25_max": 409.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Pusa, Delhi - IITM",
-      "latitude": 28.63611,
-      "longitude": 77.173332,
-      "pm25": 278.0,
-      "pm25_min": 102.0,
-      "pm25_max": 357.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Nehru Nagar, Delhi - DPCC",
-      "latitude": 28.56789,
-      "longitude": 77.250515,
-      "pm25": 404.0,
-      "pm25_min": 207.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Major Dhyan Chand National Stadium, Delhi - DPCC",
-      "latitude": 28.611281,
-      "longitude": 77.237738,
-      "pm25": 358.0,
-      "pm25_min": 147.0,
-      "pm25_max": 438.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Ghoga, Delhi-DPCC",
-      "latitude": 28.818435,
-      "longitude": 77.057932,
-      "pm25": 291.0,
-      "pm25_min": 106.0,
-      "pm25_max": 384.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Punjabi Bagh, Delhi - DPCC",
-      "latitude": 28.674045,
-      "longitude": 77.131023,
-      "pm25": 248.0,
-      "pm25_min": 217.0,
-      "pm25_max": 463.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "R K Puram, Delhi - DPCC",
-      "latitude": 28.563262,
-      "longitude": 77.186937,
-      "pm25": 401.0,
-      "pm25_min": 267.0,
-      "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Maidan Garhi, Delhi-DPCC",
-      "latitude": 28.475672,
-      "longitude": 77.213538,
-      "pm25": 227.0,
-      "pm25_min": 87.0,
-      "pm25_max": 329.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "DTU, Delhi - CPCB",
-      "latitude": 28.7500499,
-      "longitude": 77.1112615,
-      "pm25": 316.0,
-      "pm25_min": 183.0,
-      "pm25_max": 407.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Mandir Marg, Delhi - DPCC",
-      "latitude": 28.636429,
-      "longitude": 77.201067,
-      "pm25": 336.0,
-      "pm25_min": 50.0,
-      "pm25_max": 397.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Burari Crossing, Delhi - IITM",
-      "latitude": 28.7256504,
-      "longitude": 77.2011573,
-      "pm25": 339.0,
-      "pm25_min": 103.0,
-      "pm25_max": 435.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Sonia Vihar, Delhi - DPCC",
-      "latitude": 28.710508,
-      "longitude": 77.249485,
-      "pm25": 431.0,
-      "pm25_min": 270.0,
-      "pm25_max": 490.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Uttam Nagar, Delhi-DPCC",
-      "latitude": 28.6375265,
-      "longitude": 77.0571176,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Vivek Vihar, Delhi - DPCC",
-      "latitude": 28.672342,
-      "longitude": 77.31526,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 373.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -500,65 +71,43 @@
       "station": "Talkatora Garden, Delhi - DPCC",
       "latitude": 28.62181,
       "longitude": 77.1944633,
-      "pm25": 284.0,
+      "pm25": 283.0,
       "pm25_min": 112.0,
       "pm25_max": 362.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "Dwarka-Sector 8, Delhi - DPCC ",
-      "latitude": 28.5710274,
-      "longitude": 77.0719006,
-      "pm25": 352.0,
-      "pm25_min": 213.0,
-      "pm25_max": 443.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Lodhi Road, Delhi - IITM",
+      "latitude": 28.588333,
+      "longitude": 77.221667,
+      "pm25": 188.0,
+      "pm25_min": 59.0,
+      "pm25_max": 311.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "IGNOU_Maidan Garhi, Delhi - DPCC",
-      "latitude": 28.493624,
-      "longitude": 77.201159,
-      "pm25": 274.0,
-      "pm25_min": 108.0,
-      "pm25_max": 396.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "JNU, Delhi - DPCC",
+      "latitude": 28.540721,
+      "longitude": 77.168544,
+      "pm25": 265.0,
+      "pm25_min": 57.0,
+      "pm25_max": 399.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "Najafgarh, Delhi - DPCC",
-      "latitude": 28.570173,
-      "longitude": 76.933762,
-      "pm25": 315.0,
-      "pm25_min": 197.0,
-      "pm25_max": 391.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "CRRI Mathura Road, Delhi - IITM",
-      "latitude": 28.5512005,
-      "longitude": 77.2735737,
-      "pm25": 341.0,
-      "pm25_min": 160.0,
-      "pm25_max": 456.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Delhi",
-      "state": "Delhi",
-      "station": "Vasundhara Enclave, Delhi - DPCC",
-      "latitude": 28.603699,
-      "longitude": 77.321644,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "North Campus, DU, Delhi - IITM",
+      "latitude": 28.689924,
+      "longitude": 77.214261,
+      "pm25": 371.0,
+      "pm25_min": 216.0,
+      "pm25_max": 460.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -569,7 +118,194 @@
       "pm25": null,
       "pm25_min": null,
       "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Burari, Delhi-DPCC",
+      "latitude": 28.769667,
+      "longitude": 77.206805,
+      "pm25": 132.0,
+      "pm25_min": 12.0,
+      "pm25_max": 422.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "IHBAS, Dilshad Garden, Delhi - CPCB",
+      "latitude": 28.6811736,
+      "longitude": 77.3025234,
+      "pm25": 296.0,
+      "pm25_min": 216.0,
+      "pm25_max": 336.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Aya Nagar, Delhi - IITM",
+      "latitude": 28.4706914,
+      "longitude": 77.1099364,
+      "pm25": 296.0,
+      "pm25_min": 66.0,
+      "pm25_max": 402.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Badarpur, Delhi-DPCC",
+      "latitude": 28.513305,
+      "longitude": 77.32634,
+      "pm25": 327.0,
+      "pm25_min": 187.0,
+      "pm25_max": 400.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Okhla Phase-2, Delhi - DPCC",
+      "latitude": 28.530785,
+      "longitude": 77.271255,
+      "pm25": 381.0,
+      "pm25_min": 167.0,
+      "pm25_max": 482.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Rohini, Delhi - DPCC",
+      "latitude": 28.732528,
+      "longitude": 77.11992,
+      "pm25": 382.0,
+      "pm25_min": 273.0,
+      "pm25_max": 478.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Dr. Karni Singh Shooting Range, Delhi - DPCC",
+      "latitude": 28.498571,
+      "longitude": 77.26484,
+      "pm25": 345.0,
+      "pm25_min": 123.0,
+      "pm25_max": 436.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Mundka, Delhi - DPCC",
+      "latitude": 28.684678,
+      "longitude": 77.076574,
+      "pm25": 402.0,
+      "pm25_min": 307.0,
+      "pm25_max": 500.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Nehru Nagar, Delhi - DPCC",
+      "latitude": 28.56789,
+      "longitude": 77.250515,
+      "pm25": 405.0,
+      "pm25_min": 207.0,
+      "pm25_max": 500.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Tikri Kalan, Delhi-DPCC",
+      "latitude": 28.67518,
+      "longitude": 76.980506,
+      "pm25": 305.0,
+      "pm25_min": 126.0,
+      "pm25_max": 384.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Jharoda Kalan, Delhi-DPCC",
+      "latitude": 28.645274,
+      "longitude": 76.956375,
+      "pm25": 297.0,
+      "pm25_min": 199.0,
+      "pm25_max": 355.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "R K Puram, Delhi - DPCC",
+      "latitude": 28.563262,
+      "longitude": 77.186937,
+      "pm25": 401.0,
+      "pm25_min": 267.0,
+      "pm25_max": 500.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Sonia Vihar, Delhi - DPCC",
+      "latitude": 28.710508,
+      "longitude": 77.249485,
+      "pm25": 422.0,
+      "pm25_min": 270.0,
+      "pm25_max": 490.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Najafgarh, Delhi - DPCC",
+      "latitude": 28.570173,
+      "longitude": 76.933762,
+      "pm25": 304.0,
+      "pm25_min": 197.0,
+      "pm25_max": 380.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "CRRI Mathura Road, Delhi - IITM",
+      "latitude": 28.5512005,
+      "longitude": 77.2735737,
+      "pm25": 347.0,
+      "pm25_min": 160.0,
+      "pm25_max": 456.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Ghummanhera, Delhi-DPCC",
+      "latitude": 28.534762,
+      "longitude": 76.91609,
+      "pm25": 267.0,
+      "pm25_min": 163.0,
+      "pm25_max": 319.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Vasundhara Enclave, Delhi - DPCC",
+      "latitude": 28.603699,
+      "longitude": 77.321644,
+      "pm25": null,
+      "pm25_min": null,
+      "pm25_max": null,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -577,10 +313,10 @@
       "station": "Chandni Chowk, Delhi - IITM",
       "latitude": 28.656756,
       "longitude": 77.227234,
-      "pm25": 333.0,
+      "pm25": 329.0,
       "pm25_min": 173.0,
       "pm25_max": 421.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -588,10 +324,43 @@
       "station": "Commonwealth Sports Complex, Delhi - DPCC",
       "latitude": 28.615828,
       "longitude": 77.271992,
-      "pm25": 350.0,
+      "pm25": 346.0,
       "pm25_min": 226.0,
       "pm25_max": 413.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Mandir Marg, Delhi - DPCC",
+      "latitude": 28.636429,
+      "longitude": 77.201067,
+      "pm25": 335.0,
+      "pm25_min": 50.0,
+      "pm25_max": 399.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "IMD Lodhi Road, Delhi - IITM",
+      "latitude": 28.595528,
+      "longitude": 77.225749,
+      "pm25": 236.0,
+      "pm25_min": 99.0,
+      "pm25_max": 315.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Shadipur, Delhi - CPCB",
+      "latitude": 28.6514781,
+      "longitude": 77.1473105,
+      "pm25": 186.0,
+      "pm25_min": 80.0,
+      "pm25_max": 410.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -602,7 +371,128 @@
       "pm25": 237.0,
       "pm25_min": 44.0,
       "pm25_max": 370.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "IIT Delhi, Delhi - IITM",
+      "latitude": 28.54246,
+      "longitude": 77.191651,
+      "pm25": 308.0,
+      "pm25_min": 165.0,
+      "pm25_max": 392.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Wazirpur, Delhi - DPCC",
+      "latitude": 28.699793,
+      "longitude": 77.165453,
+      "pm25": 409.0,
+      "pm25_min": 311.0,
+      "pm25_max": 500.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Ghoga, Delhi-DPCC",
+      "latitude": 28.818435,
+      "longitude": 77.057932,
+      "pm25": 269.0,
+      "pm25_min": 106.0,
+      "pm25_max": 379.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Punjabi Bagh, Delhi - DPCC",
+      "latitude": 28.674045,
+      "longitude": 77.131023,
+      "pm25": 291.0,
+      "pm25_min": 217.0,
+      "pm25_max": 463.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Sri Aurobindo Marg, Delhi - DPCC",
+      "latitude": 28.531346,
+      "longitude": 77.190156,
+      "pm25": 340.0,
+      "pm25_min": 213.0,
+      "pm25_max": 395.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Karala, Delhi-DPCC",
+      "latitude": 28.7313303,
+      "longitude": 77.0402585,
+      "pm25": 213.0,
+      "pm25_min": 87.0,
+      "pm25_max": 331.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Sirifort, Delhi - CPCB",
+      "latitude": 28.5504249,
+      "longitude": 77.2159377,
+      "pm25": 366.0,
+      "pm25_min": 8.0,
+      "pm25_max": 473.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Jawaharlal Nehru Stadium, Delhi - DPCC",
+      "latitude": 28.58028,
+      "longitude": 77.233829,
+      "pm25": 375.0,
+      "pm25_min": 223.0,
+      "pm25_max": 453.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Jahangirpuri, Delhi - DPCC",
+      "latitude": 28.73282,
+      "longitude": 77.170633,
+      "pm25": null,
+      "pm25_min": null,
+      "pm25_max": null,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "NSIT Dwarka, Delhi - CPCB",
+      "latitude": 28.60909,
+      "longitude": 77.0325413,
+      "pm25": 180.0,
+      "pm25_min": 129.0,
+      "pm25_max": 253.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Pusa, Delhi - DPCC",
+      "latitude": 28.636818,
+      "longitude": 77.173597,
+      "pm25": 326.0,
+      "pm25_min": 207.0,
+      "pm25_max": 395.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -613,29 +503,95 @@
       "pm25": 411.0,
       "pm25_min": 301.0,
       "pm25_max": 500.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "IIT Delhi, Delhi - IITM",
-      "latitude": 28.54246,
-      "longitude": 77.191651,
-      "pm25": 309.0,
-      "pm25_min": 165.0,
-      "pm25_max": 400.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Ashok Vihar, Delhi - DPCC",
+      "latitude": 28.695381,
+      "longitude": 77.181665,
+      "pm25": 398.0,
+      "pm25_min": 311.0,
+      "pm25_max": 500.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "Dr. Karni Singh Shooting Range, Delhi - DPCC",
-      "latitude": 28.498571,
-      "longitude": 77.26484,
-      "pm25": 353.0,
-      "pm25_min": 123.0,
-      "pm25_max": 455.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Anand Vihar, Delhi - DPCC",
+      "latitude": 28.647622,
+      "longitude": 77.315809,
+      "pm25": 348.0,
+      "pm25_min": 226.0,
+      "pm25_max": 392.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Maidan Garhi, Delhi-DPCC",
+      "latitude": 28.475672,
+      "longitude": 77.213538,
+      "pm25": 233.0,
+      "pm25_min": 87.0,
+      "pm25_max": 329.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Burari Crossing, Delhi - IITM",
+      "latitude": 28.7256504,
+      "longitude": 77.2011573,
+      "pm25": 339.0,
+      "pm25_min": 103.0,
+      "pm25_max": 435.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Major Dhyan Chand National Stadium, Delhi - DPCC",
+      "latitude": 28.611281,
+      "longitude": 77.237738,
+      "pm25": 356.0,
+      "pm25_min": 147.0,
+      "pm25_max": 438.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Cantonment Area, Delhi - DPCC",
+      "latitude": 28.594169,
+      "longitude": 77.1251,
+      "pm25": 268.0,
+      "pm25_min": 63.0,
+      "pm25_max": 370.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Nangloi, Delhi-DPCC",
+      "latitude": 28.6835525,
+      "longitude": 77.0742812,
+      "pm25": 282.0,
+      "pm25_min": 105.0,
+      "pm25_max": 406.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "DTU, Delhi - CPCB",
+      "latitude": 28.7500499,
+      "longitude": 77.1112615,
+      "pm25": 332.0,
+      "pm25_min": 183.0,
+      "pm25_max": 456.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -643,21 +599,65 @@
       "station": "Alipur, Delhi - DPCC",
       "latitude": 28.815329,
       "longitude": 77.15301,
-      "pm25": 389.0,
+      "pm25": 392.0,
       "pm25_min": 270.0,
-      "pm25_max": 492.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 480.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "NSIT Dwarka, Delhi - CPCB",
-      "latitude": 28.60909,
-      "longitude": 77.0325413,
-      "pm25": 183.0,
-      "pm25_min": 129.0,
-      "pm25_max": 253.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "NIH Narela, Delhi - DPCC",
+      "latitude": 28.858447,
+      "longitude": 77.095248,
+      "pm25": 345.0,
+      "pm25_min": 214.0,
+      "pm25_max": 410.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Uttam Nagar, Delhi-DPCC",
+      "latitude": 28.6375265,
+      "longitude": 77.0571176,
+      "pm25": null,
+      "pm25_min": null,
+      "pm25_max": null,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Dwarka-Sector 8, Delhi - DPCC ",
+      "latitude": 28.5710274,
+      "longitude": 77.0719006,
+      "pm25": 356.0,
+      "pm25_min": 213.0,
+      "pm25_max": 443.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "IGNOU_Maidan Garhi, Delhi - DPCC",
+      "latitude": 28.493624,
+      "longitude": 77.201159,
+      "pm25": 284.0,
+      "pm25_min": 108.0,
+      "pm25_max": 410.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Vivek Vihar, Delhi - DPCC",
+      "latitude": 28.672342,
+      "longitude": 77.31526,
+      "pm25": 419.0,
+      "pm25_min": 333.0,
+      "pm25_max": 464.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
@@ -665,32 +665,43 @@
       "station": "Patparganj, Delhi - DPCC",
       "latitude": 28.623763,
       "longitude": 77.287209,
-      "pm25": 390.0,
+      "pm25": 384.0,
       "pm25_min": 297.0,
-      "pm25_max": 460.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 456.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "IHBAS, Dilshad Garden, Delhi - CPCB",
-      "latitude": 28.6811736,
-      "longitude": 77.3025234,
-      "pm25": 298.0,
-      "pm25_min": 216.0,
-      "pm25_max": 336.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Pusa, Delhi - IITM",
+      "latitude": 28.63611,
+      "longitude": 77.173332,
+      "pm25": 275.0,
+      "pm25_min": 102.0,
+      "pm25_max": 343.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Delhi",
       "state": "Delhi",
-      "station": "Rohini, Delhi - DPCC",
-      "latitude": 28.732528,
-      "longitude": 77.11992,
-      "pm25": 376.0,
-      "pm25_min": 273.0,
-      "pm25_max": 431.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Chhawla, Delhi-DPCC",
+      "latitude": 28.553573,
+      "longitude": 76.993845,
+      "pm25": 292.0,
+      "pm25_min": 209.0,
+      "pm25_max": 338.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "station": "Bawana, Delhi - DPCC",
+      "latitude": 28.7762,
+      "longitude": 77.051074,
+      "pm25": 399.0,
+      "pm25_min": 237.0,
+      "pm25_max": 500.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Bengaluru",
@@ -698,54 +709,10 @@
       "station": "Hebbal, Bengaluru - KSPCB",
       "latitude": 13.029152,
       "longitude": 77.585901,
-      "pm25": 118.0,
+      "pm25": 114.0,
       "pm25_min": 43.0,
       "pm25_max": 299.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "station": "City Railway Station, Bengaluru - KSPCB",
-      "latitude": 12.9756843,
-      "longitude": 77.5660749,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "station": "Hombegowda Nagar, Bengaluru - KSPCB",
-      "latitude": 12.938539,
-      "longitude": 77.5901,
-      "pm25": 81.0,
-      "pm25_min": 49.0,
-      "pm25_max": 111.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "station": "Silk Board, Bengaluru - KSPCB",
-      "latitude": 12.917348,
-      "longitude": 77.622813,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Bengaluru",
-      "state": "Karnataka",
-      "station": "Jigani, Bengaluru - KSPCB",
-      "latitude": 12.7816279,
-      "longitude": 77.6299145,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Bengaluru",
@@ -756,18 +723,18 @@
       "pm25": 163.0,
       "pm25_min": 60.0,
       "pm25_max": 257.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Bengaluru",
       "state": "Karnataka",
-      "station": "Shivapura_Peenya, Bengaluru - KSPCB",
-      "latitude": 13.0246342,
-      "longitude": 77.5080115,
-      "pm25": 83.0,
-      "pm25_min": 63.0,
-      "pm25_max": 191.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Jigani, Bengaluru - KSPCB",
+      "latitude": 12.7816279,
+      "longitude": 77.6299145,
+      "pm25": null,
+      "pm25_min": null,
+      "pm25_max": null,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Bengaluru",
@@ -778,128 +745,51 @@
       "pm25": null,
       "pm25_min": null,
       "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
-      "latitude": 19.0632143,
-      "longitude": 72.8456324,
-      "pm25": 170.0,
-      "pm25_min": 91.0,
-      "pm25_max": 228.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "station": "Shivapura_Peenya, Bengaluru - KSPCB",
+      "latitude": 13.0246342,
+      "longitude": 77.5080115,
+      "pm25": 82.0,
+      "pm25_min": 57.0,
+      "pm25_max": 191.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Khindipada-Bhandup West, Mumbai - IITM",
-      "latitude": 19.1653323,
-      "longitude": 72.922099,
-      "pm25": 116.0,
-      "pm25_min": 82.0,
-      "pm25_max": 175.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "station": "Silk Board, Bengaluru - KSPCB",
+      "latitude": 12.917348,
+      "longitude": 77.622813,
+      "pm25": null,
+      "pm25_min": null,
+      "pm25_max": null,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Colaba, Mumbai - MPCB",
-      "latitude": 18.91,
-      "longitude": 72.82,
-      "pm25": 127.0,
-      "pm25_min": 84.0,
-      "pm25_max": 192.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "station": "Hombegowda Nagar, Bengaluru - KSPCB",
+      "latitude": 12.938539,
+      "longitude": 77.5901,
+      "pm25": 80.0,
+      "pm25_min": 49.0,
+      "pm25_max": 111.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Ghatkopar, Mumbai - BMC",
-      "latitude": 19.083694,
-      "longitude": 72.920967,
-      "pm25": 124.0,
-      "pm25_min": 83.0,
-      "pm25_max": 208.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Chembur, Mumbai - MPCB",
-      "latitude": 19.0364585,
-      "longitude": 72.8954371,
-      "pm25": 89.0,
-      "pm25_min": 74.0,
-      "pm25_max": 119.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Mindspace-Malad West, Mumbai - MPCB",
-      "latitude": 19.1878657,
-      "longitude": 72.8304069,
-      "pm25": 104.0,
-      "pm25_min": 66.0,
-      "pm25_max": 153.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Bandra Kurla Complex, Mumbai - IITM",
-      "latitude": 19.053536,
-      "longitude": 72.84643,
-      "pm25": 188.0,
-      "pm25_min": 107.0,
-      "pm25_max": 264.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Kandivali West, Mumbai - BMC",
-      "latitude": 19.215859,
-      "longitude": 72.831718,
-      "pm25": 145.0,
-      "pm25_min": 97.0,
-      "pm25_max": 232.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Worli, Mumbai - MPCB",
-      "latitude": 18.9936162,
-      "longitude": 72.8128113,
-      "pm25": 158.0,
-      "pm25_min": 80.0,
-      "pm25_max": 270.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Malad West, Mumbai - IITM",
-      "latitude": 19.19709,
-      "longitude": 72.82204,
-      "pm25": 215.0,
-      "pm25_min": 136.0,
-      "pm25_max": 297.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Deonar, Mumbai - IITM",
-      "latitude": 19.04946,
-      "longitude": 72.923,
-      "pm25": 205.0,
-      "pm25_min": 103.0,
-      "pm25_max": 298.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "station": "City Railway Station, Bengaluru - KSPCB",
+      "latitude": 12.9756843,
+      "longitude": 77.5660749,
+      "pm25": null,
+      "pm25_min": null,
+      "pm25_max": null,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Mumbai",
@@ -907,54 +797,10 @@
       "station": "Sion, Mumbai - MPCB",
       "latitude": 19.047,
       "longitude": 72.8746,
-      "pm25": 123.0,
+      "pm25": 134.0,
       "pm25_min": 76.0,
-      "pm25_max": 164.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Shivaji Nagar, Mumbai - BMC",
-      "latitude": 19.060498,
-      "longitude": 72.923356,
-      "pm25": 142.0,
-      "pm25_min": 49.0,
-      "pm25_max": 199.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Chakala-Andheri East, Mumbai - IITM",
-      "latitude": 19.11074,
-      "longitude": 72.86084,
-      "pm25": 123.0,
-      "pm25_min": 59.0,
-      "pm25_max": 207.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Borivali East, Mumbai - MPCB",
-      "latitude": 19.2243333,
-      "longitude": 72.8658113,
-      "pm25": 83.0,
-      "pm25_min": 60.0,
-      "pm25_max": 97.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Mazgaon, Mumbai - IITM",
-      "latitude": 18.96702,
-      "longitude": 72.84214,
-      "pm25": null,
-      "pm25_min": null,
-      "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 216.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Mumbai",
@@ -962,76 +808,10 @@
       "station": "Bandra Kurla Complex, Mumbai - MPCB",
       "latitude": 19.065931,
       "longitude": 72.862131,
-      "pm25": 155.0,
-      "pm25_min": 93.0,
+      "pm25": 164.0,
+      "pm25_min": 102.0,
       "pm25_max": 230.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Byculla, Mumbai - BMC",
-      "latitude": 18.9767,
-      "longitude": 72.838,
-      "pm25": 119.0,
-      "pm25_min": 74.0,
-      "pm25_max": 217.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Borivali East, Mumbai - IITM",
-      "latitude": 19.23241,
-      "longitude": 72.86895,
-      "pm25": 133.0,
-      "pm25_min": 93.0,
-      "pm25_max": 175.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
-      "latitude": 19.000083,
-      "longitude": 72.813993,
-      "pm25": 160.0,
-      "pm25_min": 42.0,
-      "pm25_max": 219.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Powai, Mumbai - MPCB",
-      "latitude": 19.1375,
-      "longitude": 72.915056,
-      "pm25": 87.0,
-      "pm25_min": 62.0,
-      "pm25_max": 181.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Kurla, Mumbai - MPCB",
-      "latitude": 19.0863,
-      "longitude": 72.8888,
-      "pm25": 145.0,
-      "pm25_min": 84.0,
-      "pm25_max": 237.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Mumbai",
-      "state": "Maharashtra",
-      "station": "Sewri, Mumbai - BMC",
-      "latitude": 19.000084,
-      "longitude": 72.85673,
-      "pm25": 129.0,
-      "pm25_min": 88.0,
-      "pm25_max": 240.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Mumbai",
@@ -1042,18 +822,260 @@
       "pm25": null,
       "pm25_min": null,
       "pm25_max": null,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Ghatkopar, Mumbai - BMC",
+      "latitude": 19.083694,
+      "longitude": 72.920967,
+      "pm25": 122.0,
+      "pm25_min": 83.0,
+      "pm25_max": 208.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Chembur, Mumbai - MPCB",
+      "latitude": 19.0364585,
+      "longitude": 72.8954371,
+      "pm25": 91.0,
+      "pm25_min": 74.0,
+      "pm25_max": 119.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Powai, Mumbai - MPCB",
+      "latitude": 19.1375,
+      "longitude": 72.915056,
+      "pm25": 90.0,
+      "pm25_min": 62.0,
+      "pm25_max": 181.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Worli, Mumbai - MPCB",
+      "latitude": 18.9936162,
+      "longitude": 72.8128113,
+      "pm25": 171.0,
+      "pm25_min": 80.0,
+      "pm25_max": 270.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Deonar, Mumbai - IITM",
+      "latitude": 19.04946,
+      "longitude": 72.923,
+      "pm25": 214.0,
+      "pm25_min": 103.0,
+      "pm25_max": 298.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Khindipada-Bhandup West, Mumbai - IITM",
+      "latitude": 19.1653323,
+      "longitude": 72.922099,
+      "pm25": 126.0,
+      "pm25_min": 82.0,
+      "pm25_max": 191.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Mazgaon, Mumbai - IITM",
+      "latitude": 18.96702,
+      "longitude": 72.84214,
+      "pm25": 137.0,
+      "pm25_min": 75.0,
+      "pm25_max": 218.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Kurla, Mumbai - MPCB",
+      "latitude": 19.0863,
+      "longitude": 72.8888,
+      "pm25": 155.0,
+      "pm25_min": 84.0,
+      "pm25_max": 237.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Kandivali West, Mumbai - BMC",
+      "latitude": 19.215859,
+      "longitude": 72.831718,
+      "pm25": 160.0,
+      "pm25_min": 97.0,
+      "pm25_max": 232.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Shivaji Nagar, Mumbai - BMC",
+      "latitude": 19.060498,
+      "longitude": 72.923356,
+      "pm25": 145.0,
+      "pm25_min": 49.0,
+      "pm25_max": 193.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Kherwadi_Bandra East, Mumbai - MPCB",
+      "latitude": 19.0632143,
+      "longitude": 72.8456324,
+      "pm25": 173.0,
+      "pm25_min": 107.0,
+      "pm25_max": 228.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Siddharth Nagar-Worli, Mumbai - IITM",
+      "latitude": 19.000083,
+      "longitude": 72.813993,
+      "pm25": 193.0,
+      "pm25_min": 42.0,
+      "pm25_max": 304.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Malad West, Mumbai - IITM",
+      "latitude": 19.19709,
+      "longitude": 72.82204,
+      "pm25": 233.0,
+      "pm25_min": 136.0,
+      "pm25_max": 297.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Sewri, Mumbai - BMC",
+      "latitude": 19.000084,
+      "longitude": 72.85673,
+      "pm25": 138.0,
+      "pm25_min": 91.0,
+      "pm25_max": 240.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Chakala-Andheri East, Mumbai - IITM",
+      "latitude": 19.11074,
+      "longitude": 72.86084,
+      "pm25": 129.0,
+      "pm25_min": 90.0,
+      "pm25_max": 202.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Borivali East, Mumbai - IITM",
+      "latitude": 19.23241,
+      "longitude": 72.86895,
+      "pm25": 135.0,
+      "pm25_min": 93.0,
+      "pm25_max": 175.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Colaba, Mumbai - MPCB",
+      "latitude": 18.91,
+      "longitude": 72.82,
+      "pm25": 136.0,
+      "pm25_min": 84.0,
+      "pm25_max": 192.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Byculla, Mumbai - BMC",
+      "latitude": 18.9767,
+      "longitude": 72.838,
+      "pm25": 124.0,
+      "pm25_min": 78.0,
+      "pm25_max": 217.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Borivali East, Mumbai - MPCB",
+      "latitude": 19.2243333,
+      "longitude": 72.8658113,
+      "pm25": 84.0,
+      "pm25_min": 60.0,
+      "pm25_max": 104.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Mindspace-Malad West, Mumbai - MPCB",
+      "latitude": 19.1878657,
+      "longitude": 72.8304069,
+      "pm25": 114.0,
+      "pm25_min": 74.0,
+      "pm25_max": 153.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "station": "Bandra Kurla Complex, Mumbai - IITM",
+      "latitude": 19.053536,
+      "longitude": 72.84643,
+      "pm25": 199.0,
+      "pm25_min": 107.0,
+      "pm25_max": 264.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "station": "Royapuram, Chennai - TNPCB",
-      "latitude": 13.1036,
-      "longitude": 80.2909,
-      "pm25": 119.0,
-      "pm25_min": 43.0,
-      "pm25_max": 272.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Kodungaiyur, Chennai - TNPCB",
+      "latitude": 13.1278,
+      "longitude": 80.2642,
+      "pm25": 191.0,
+      "pm25_min": 87.0,
+      "pm25_max": 353.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "station": "Manali Village, Chennai - TNPCB",
+      "latitude": 13.1662,
+      "longitude": 80.2584,
+      "pm25": 109.0,
+      "pm25_min": 55.0,
+      "pm25_max": 229.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Chennai",
@@ -1064,7 +1086,7 @@
       "pm25": 87.0,
       "pm25_min": 54.0,
       "pm25_max": 192.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Chennai",
@@ -1072,10 +1094,10 @@
       "station": "Perungudi, Chennai - TNPCB",
       "latitude": 12.9533,
       "longitude": 80.2357,
-      "pm25": 139.0,
-      "pm25_min": 75.0,
+      "pm25": 125.0,
+      "pm25_min": 59.0,
       "pm25_max": 300.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Chennai",
@@ -1086,29 +1108,18 @@
       "pm25": 63.0,
       "pm25_min": 63.0,
       "pm25_max": 63.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Chennai",
       "state": "Tamil Nadu",
-      "station": "Manali Village, Chennai - TNPCB",
-      "latitude": 13.1662,
-      "longitude": 80.2584,
-      "pm25": 132.0,
-      "pm25_min": 55.0,
-      "pm25_max": 229.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Chennai",
-      "state": "Tamil Nadu",
-      "station": "Kodungaiyur, Chennai - TNPCB",
-      "latitude": 13.1278,
-      "longitude": 80.2642,
-      "pm25": 218.0,
-      "pm25_min": 87.0,
-      "pm25_max": 353.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Royapuram, Chennai - TNPCB",
+      "latitude": 13.1036,
+      "longitude": 80.2909,
+      "pm25": 104.0,
+      "pm25_min": 43.0,
+      "pm25_max": 272.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Chennai",
@@ -1116,32 +1127,32 @@
       "station": "Arumbakkam, Chennai - TNPCB",
       "latitude": 13.0664,
       "longitude": 80.2112,
-      "pm25": 174.0,
+      "pm25": 152.0,
       "pm25_min": 78.0,
       "pm25_max": 305.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
       "state": "Telangana",
-      "station": "IDA Pashamylaram, Hyderabad - TSPCB",
-      "latitude": 17.5316895,
-      "longitude": 78.218939,
-      "pm25": 73.0,
-      "pm25_min": 25.0,
-      "pm25_max": 187.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "ECIL Kapra, Hyderabad - TSPCB",
+      "latitude": 17.470431,
+      "longitude": 78.566959,
+      "pm25": 57.0,
+      "pm25_min": 53.0,
+      "pm25_max": 62.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
       "state": "Telangana",
-      "station": "Sanathnagar, Hyderabad - TSPCB",
-      "latitude": 17.4559458,
-      "longitude": 78.4332152,
-      "pm25": 126.0,
-      "pm25_min": 54.0,
-      "pm25_max": 187.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Ramachandrapuram, Hyderabad - TSPCB",
+      "latitude": 17.528544,
+      "longitude": 78.286195,
+      "pm25": 44.0,
+      "pm25_min": 33.0,
+      "pm25_max": 53.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
@@ -1149,21 +1160,54 @@
       "station": "Kokapet, Hyderabad - TSPCB",
       "latitude": 17.393559,
       "longitude": 78.339194,
-      "pm25": 66.0,
-      "pm25_min": 45.0,
+      "pm25": 64.0,
+      "pm25_min": 43.0,
       "pm25_max": 100.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
       "state": "Telangana",
-      "station": "IITH Kandi, Hyderabad - TSPCB",
-      "latitude": 17.585705,
-      "longitude": 78.126199,
-      "pm25": 57.0,
-      "pm25_min": 46.0,
-      "pm25_max": 73.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "ICRISAT Patancheru, Hyderabad - TSPCB",
+      "latitude": 17.5184,
+      "longitude": 78.278777,
+      "pm25": 84.0,
+      "pm25_min": 38.0,
+      "pm25_max": 173.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "station": "Nacharam_TSIIC IALA, Hyderabad - TSPCB",
+      "latitude": 17.429398,
+      "longitude": 78.569354,
+      "pm25": 50.0,
+      "pm25_min": 42.0,
+      "pm25_max": 62.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "station": "Kompally Municipal Office, Hyderabad - TSPCB",
+      "latitude": 17.544899,
+      "longitude": 78.486949,
+      "pm25": 37.0,
+      "pm25_min": 28.0,
+      "pm25_max": 51.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "station": "Zoo Park, Hyderabad - TSPCB",
+      "latitude": 17.349694,
+      "longitude": 78.451437,
+      "pm25": 107.0,
+      "pm25_min": 73.0,
+      "pm25_max": 155.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
@@ -1173,85 +1217,19 @@
       "longitude": 78.334361,
       "pm25": 54.0,
       "pm25_min": 29.0,
-      "pm25_max": 78.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 75.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
       "state": "Telangana",
-      "station": "Nacharam_TSIIC IALA, Hyderabad - TSPCB",
-      "latitude": 17.429398,
-      "longitude": 78.569354,
-      "pm25": 51.0,
-      "pm25_min": 42.0,
-      "pm25_max": 62.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "station": "ECIL Kapra, Hyderabad - TSPCB",
-      "latitude": 17.470431,
-      "longitude": 78.566959,
-      "pm25": 60.0,
-      "pm25_min": 53.0,
-      "pm25_max": 79.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "station": "New Malakpet, Hyderabad - TSPCB",
-      "latitude": 17.37206,
-      "longitude": 78.50864,
-      "pm25": 100.0,
-      "pm25_min": 45.0,
-      "pm25_max": 239.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "station": "Ramachandrapuram, Hyderabad - TSPCB",
-      "latitude": 17.528544,
-      "longitude": 78.286195,
-      "pm25": 48.0,
-      "pm25_min": 33.0,
-      "pm25_max": 53.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "station": "Somajiguda, Hyderabad - TSPCB",
-      "latitude": 17.417094,
-      "longitude": 78.457437,
-      "pm25": 171.0,
+      "station": "Sanathnagar, Hyderabad - TSPCB",
+      "latitude": 17.4559458,
+      "longitude": 78.4332152,
+      "pm25": 121.0,
       "pm25_min": 54.0,
-      "pm25_max": 277.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "station": "Kompally Municipal Office, Hyderabad - TSPCB",
-      "latitude": 17.544899,
-      "longitude": 78.486949,
-      "pm25": 36.0,
-      "pm25_min": 28.0,
-      "pm25_max": 51.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Hyderabad",
-      "state": "Telangana",
-      "station": "Zoo Park, Hyderabad - TSPCB",
-      "latitude": 17.349694,
-      "longitude": 78.451437,
-      "pm25": 106.0,
-      "pm25_min": 73.0,
-      "pm25_max": 161.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 183.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
@@ -1259,43 +1237,54 @@
       "station": "Bollaram Industrial Area, Hyderabad - TSPCB",
       "latitude": 17.518,
       "longitude": 78.383,
-      "pm25": 73.0,
+      "pm25": 77.0,
       "pm25_min": 38.0,
       "pm25_max": 123.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Hyderabad",
       "state": "Telangana",
-      "station": "ICRISAT Patancheru, Hyderabad - TSPCB",
-      "latitude": 17.5184,
-      "longitude": 78.278777,
-      "pm25": 100.0,
-      "pm25_min": 38.0,
-      "pm25_max": 190.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "IDA Pashamylaram, Hyderabad - TSPCB",
+      "latitude": 17.5316895,
+      "longitude": 78.218939,
+      "pm25": 70.0,
+      "pm25_min": 25.0,
+      "pm25_max": 187.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Kolkata",
-      "state": "West Bengal",
-      "station": "Bidhannagar, Kolkata - WBPCB",
-      "latitude": 22.58157048,
-      "longitude": 88.41002457,
-      "pm25": 165.0,
-      "pm25_min": 79.0,
-      "pm25_max": 300.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "station": "New Malakpet, Hyderabad - TSPCB",
+      "latitude": 17.37206,
+      "longitude": 78.50864,
+      "pm25": 85.0,
+      "pm25_min": 45.0,
+      "pm25_max": 239.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Kolkata",
-      "state": "West Bengal",
-      "station": "Jadavpur, Kolkata - WBPCB",
-      "latitude": 22.49929,
-      "longitude": 88.36917,
-      "pm25": 183.0,
-      "pm25_min": 88.0,
-      "pm25_max": 280.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "station": "Somajiguda, Hyderabad - TSPCB",
+      "latitude": 17.417094,
+      "longitude": 78.457437,
+      "pm25": 143.0,
+      "pm25_min": 54.0,
+      "pm25_max": 269.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "station": "IITH Kandi, Hyderabad - TSPCB",
+      "latitude": 17.585705,
+      "longitude": 78.126199,
+      "pm25": 59.0,
+      "pm25_min": 48.0,
+      "pm25_max": 73.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Kolkata",
@@ -1303,21 +1292,21 @@
       "station": "Fort William, Kolkata - WBPCB",
       "latitude": 22.55664,
       "longitude": 88.342674,
-      "pm25": 184.0,
+      "pm25": 185.0,
       "pm25_min": 87.0,
-      "pm25_max": 310.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 309.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Kolkata",
       "state": "West Bengal",
-      "station": "Ballygunge, Kolkata - WBPCB",
-      "latitude": 22.5367507,
-      "longitude": 88.3638022,
-      "pm25": 140.0,
-      "pm25_min": 10.0,
-      "pm25_max": 305.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Jadavpur, Kolkata - WBPCB",
+      "latitude": 22.49929,
+      "longitude": 88.36917,
+      "pm25": 191.0,
+      "pm25_min": 88.0,
+      "pm25_max": 312.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Kolkata",
@@ -1325,21 +1314,21 @@
       "station": "Rabindra Bharati University, Kolkata - WBPCB",
       "latitude": 22.627847,
       "longitude": 88.380669,
-      "pm25": 87.0,
+      "pm25": 86.0,
       "pm25_min": 46.0,
-      "pm25_max": 149.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 165.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Kolkata",
       "state": "West Bengal",
-      "station": "Victoria, Kolkata - WBPCB",
-      "latitude": 22.5448082,
-      "longitude": 88.3403691,
-      "pm25": 184.0,
-      "pm25_min": 83.0,
-      "pm25_max": 313.0,
-      "last_update": "22-12-2026 21:00:00"
+      "station": "Bidhannagar, Kolkata - WBPCB",
+      "latitude": 22.58157048,
+      "longitude": 88.41002457,
+      "pm25": 178.0,
+      "pm25_min": 79.0,
+      "pm25_max": 311.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Kolkata",
@@ -1347,54 +1336,32 @@
       "station": "Rabindra Sarobar, Kolkata - WBPCB",
       "latitude": 22.51106,
       "longitude": 88.35142,
-      "pm25": 130.0,
+      "pm25": 134.0,
       "pm25_min": 67.0,
-      "pm25_max": 204.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 247.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "station": "Rakhial, Ahmedabad - IITM",
-      "latitude": 23.016834,
-      "longitude": 72.625775,
-      "pm25": 109.0,
-      "pm25_min": 48.0,
-      "pm25_max": 272.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "station": "Ballygunge, Kolkata - WBPCB",
+      "latitude": 22.5367507,
+      "longitude": 88.3638022,
+      "pm25": 145.0,
+      "pm25_min": 10.0,
+      "pm25_max": 305.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "station": "Raikhad, Ahmedabad - IITM",
-      "latitude": 23.020509,
-      "longitude": 72.579261,
-      "pm25": 104.0,
-      "pm25_min": 72.0,
-      "pm25_max": 167.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "station": "Maninagar, Ahmedabad - GPCB",
-      "latitude": 23.002657,
-      "longitude": 72.591912,
-      "pm25": 108.0,
-      "pm25_min": 41.0,
-      "pm25_max": 244.0,
-      "last_update": "22-12-2026 21:00:00"
-    },
-    {
-      "city": "Ahmedabad",
-      "state": "Gujarat",
-      "station": "SAC ISRO Satellite, Ahmedabad - IITM",
-      "latitude": 23.023389,
-      "longitude": 72.515201,
-      "pm25": 100.0,
-      "pm25_min": 69.0,
-      "pm25_max": 170.0,
-      "last_update": "22-12-2026 21:00:00"
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "station": "Victoria, Kolkata - WBPCB",
+      "latitude": 22.5448082,
+      "longitude": 88.3403691,
+      "pm25": 182.0,
+      "pm25_min": 83.0,
+      "pm25_max": 307.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Ahmedabad",
@@ -1402,10 +1369,43 @@
       "station": "Gyaspur, Ahmedabad - IITM",
       "latitude": 22.977134,
       "longitude": 72.553024,
-      "pm25": 88.0,
-      "pm25_min": 55.0,
-      "pm25_max": 169.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25": 73.0,
+      "pm25_min": 50.0,
+      "pm25_max": 113.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "station": "Raikhad, Ahmedabad - IITM",
+      "latitude": 23.020509,
+      "longitude": 72.579261,
+      "pm25": 102.0,
+      "pm25_min": 72.0,
+      "pm25_max": 167.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "station": "Maninagar, Ahmedabad - GPCB",
+      "latitude": 23.002657,
+      "longitude": 72.591912,
+      "pm25": 119.0,
+      "pm25_min": 41.0,
+      "pm25_max": 235.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "station": "SAC ISRO Satellite, Ahmedabad - IITM",
+      "latitude": 23.023389,
+      "longitude": 72.515201,
+      "pm25": 93.0,
+      "pm25_min": 69.0,
+      "pm25_max": 131.0,
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Ahmedabad",
@@ -1414,9 +1414,9 @@
       "latitude": 23.041137,
       "longitude": 72.456691,
       "pm25": 105.0,
-      "pm25_min": 58.0,
+      "pm25_min": 64.0,
       "pm25_max": 260.0,
-      "last_update": "22-12-2026 21:00:00"
+      "last_update": "23-12-2026 02:00:00"
     },
     {
       "city": "Ahmedabad",
@@ -1424,10 +1424,21 @@
       "station": "Chandkheda, Ahmedabad - IITM",
       "latitude": 23.107969,
       "longitude": 72.574648,
-      "pm25": 94.0,
+      "pm25": 92.0,
       "pm25_min": 68.0,
-      "pm25_max": 134.0,
-      "last_update": "22-12-2026 21:00:00"
+      "pm25_max": 123.0,
+      "last_update": "23-12-2026 02:00:00"
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "station": "Rakhial, Ahmedabad - IITM",
+      "latitude": 23.016834,
+      "longitude": 72.625775,
+      "pm25": 75.0,
+      "pm25_min": 48.0,
+      "pm25_max": 119.0,
+      "last_update": "23-12-2026 02:00:00"
     }
   ]
 }
